@@ -1,0 +1,12 @@
+{
+  "name": "korean-law-search",
+  "version": "1.0.0",
+  "description": "Find Korean statutes, local ordinances and court decisions. Retrieve provisions and compare sources with read-only MCP tools.",
+  "mcpServers": {
+    "korean-law-search": {
+      "type": "http",
+      "url": "https://mcp.gomdori.app/law/openai",
+      "trust": false
+    }
+  }
+}
